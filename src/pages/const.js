@@ -1,6 +1,6 @@
 const CURRENT_YEAR = 2026;
 
-const CURRENT_MONTH = 10;
+const CURRENT_MONTH = 11;
 
 const MONTH_LIST = Array.from({ length: 12 }, (_, index) => 12 - index);
 
